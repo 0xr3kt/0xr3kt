@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="1288" viewBox="0 0 882 1288" role="img" aria-label="0xr3kt profile">
+  <rect width="100%" height="100%" rx="10" fill="#000000"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#ffffff">
+  <text x="28" y="44" xml:space="preserve"># 0xr3kt</text>
+  <text x="28" y="66" xml:space="preserve"></text>
+  <text x="28" y="88" xml:space="preserve">&gt; Security researcher, AI engineer and full-stack systems builder.</text>
+  <text x="28" y="110" xml:space="preserve">&gt; Founder of DataBlue, web intelligence for LLMs.</text>
+  <text x="28" y="132" xml:space="preserve"></text>
+  <text x="28" y="154" xml:space="preserve">Status: online, shipping. Works across application security, LLM agents,</text>
+  <text x="28" y="176" xml:space="preserve">deep research, distributed backends, developer tooling and production</text>
+  <text x="28" y="198" xml:space="preserve">product engineering.</text>
+  <text x="28" y="220" xml:space="preserve"></text>
+  <text x="28" y="242" xml:space="preserve">## Projects</text>
+  <text x="28" y="264" xml:space="preserve"></text>
+  <text x="28" y="286" xml:space="preserve">What I build, and where to find it.</text>
+  <text x="28" y="308" xml:space="preserve"></text>
+  <text x="28" y="330" xml:space="preserve">| Project         | What it is                               | Address                           |</text>
+  <text x="28" y="352" xml:space="preserve">| --------------- | ---------------------------------------- | --------------------------------- |</text>
+  <text x="28" y="374" xml:space="preserve">| DataBlue        | Web intelligence and LLM-ready data APIs | datablue.dev                      |</text>
+  <text x="28" y="396" xml:space="preserve">| PocketDev       | Portable developer experience in Dart    | github.com/0xr3kt/PocketDev       |</text>
+  <text x="28" y="418" xml:space="preserve">| i3-setup        | Focused Linux and i3 dev environment     | github.com/0xr3kt/i3-setup        |</text>
+  <text x="28" y="440" xml:space="preserve">| flint-framework | Agent tooling                            | github.com/0xr3kt/flint-framework |</text>
+  <text x="28" y="462" xml:space="preserve"></text>
+  <text x="28" y="484" xml:space="preserve">## Stack</text>
+  <text x="28" y="506" xml:space="preserve"></text>
+  <text x="28" y="528" xml:space="preserve">What I build it with.</text>
+  <text x="28" y="550" xml:space="preserve"></text>
+  <text x="28" y="572" xml:space="preserve">| Layer     | Tools                                                      |</text>
+  <text x="28" y="594" xml:space="preserve">| --------- | ---------------------------------------------------------- |</text>
+  <text x="28" y="616" xml:space="preserve">| Languages | python, typescript, javascript, go, rust, dart, bash       |</text>
+  <text x="28" y="638" xml:space="preserve">| Web       | nodejs, react, nextjs, fastapi, tailwind, vite             |</text>
+  <text x="28" y="660" xml:space="preserve">| ML        | pytorch, tensorflow                                        |</text>
+  <text x="28" y="682" xml:space="preserve">| Infra     | postgres, redis, docker, nginx, linux, git, github-actions |</text>
+  <text x="28" y="704" xml:space="preserve">| Focus     | appsec, llm agents, deep research                          |</text>
+  <text x="28" y="726" xml:space="preserve"></text>
+  <text x="28" y="748" xml:space="preserve">## Signal</text>
+  <text x="28" y="770" xml:space="preserve"></text>
+  <text x="28" y="792" xml:space="preserve">Live GitHub numbers, refreshed every 15 minutes.</text>
+  <text x="28" y="814" xml:space="preserve"></text>
+  <text x="28" y="836" xml:space="preserve">| Metric         | Value      |</text>
+  <text x="28" y="858" xml:space="preserve">| -------------- | ---------- |</text>
+  <text x="28" y="880" xml:space="preserve">| Contributions  | 1,025      |</text>
+  <text x="28" y="902" xml:space="preserve">| Lines written  | 820,017    |</text>
+  <text x="28" y="924" xml:space="preserve">| Commits        | 1,003      |</text>
+  <text x="28" y="946" xml:space="preserve">| Repositories   | 10         |</text>
+  <text x="28" y="968" xml:space="preserve">| Pull requests  | 7          |</text>
+  <text x="28" y="990" xml:space="preserve">| Stars          | 11         |</text>
+  <text x="28" y="1012" xml:space="preserve">| Current streak | 1 day      |</text>
+  <text x="28" y="1034" xml:space="preserve">| Longest streak | 10 days    |</text>
+  <text x="28" y="1056" xml:space="preserve">| Last synced    | 2026-12-14 |</text>
+  <text x="28" y="1078" xml:space="preserve"></text>
+  <text x="28" y="1100" xml:space="preserve">## Contact</text>
+  <text x="28" y="1122" xml:space="preserve"></text>
+  <text x="28" y="1144" xml:space="preserve">Where to reach me.</text>
+  <text x="28" y="1166" xml:space="preserve"></text>
+  <text x="28" y="1188" xml:space="preserve">| Channel  | Address                   |</text>
+  <text x="28" y="1210" xml:space="preserve">| -------- | ------------------------- |</text>
+  <text x="28" y="1232" xml:space="preserve">| GitHub   | https://github.com/0xr3kt |</text>
+  <text x="28" y="1254" xml:space="preserve">| DataBlue | https://datablue.dev      |</text>
+  </g>
+</svg>
