@@ -1,42 +1,27 @@
-```text
-   ____      _         _     _
-  |  _ \    / \       | |   / \
-  | |_) |  / _ \   _  | |  / _ \
-  |  _ <  / ___ \ | |_| | / ___ \
-  |_| \_\/_/   \_\ \___/ /_/   \_\
-```
-
 # 0xr3kt
 
-> **security researcher** &nbsp;·&nbsp; **ai engineer** &nbsp;·&nbsp; **full-stack systems builder**
-> founder of [DataBlue](https://datablue.dev) — web intelligence for LLMs
+> Security researcher, AI engineer and full-stack systems builder. Founder of DataBlue, web intelligence for LLMs. I work across application security, LLM agents, deep research, distributed backends, developer tooling and production product engineering.
 
-<p align="left">
-  <a href="https://datablue.dev"><img src="https://img.shields.io/badge/FOUNDER-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="Founder of DataBlue" /></a>
-  <a href="https://github.com/0xr3kt?tab=followers"><img src="https://img.shields.io/github/followers/0xr3kt?label=FOLLOWERS&style=for-the-badge&color=24ebd9&labelColor=081411" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=0xr3kt&label=PROFILE%20VIEWS&color=24ebd9&labelColor=081411&style=for-the-badge&abbreviated=true" alt="Profile views" />
-</p>
+Status: online, shipping. Primary contact is GitHub. Everything below is a pointer: what I build, what I build it with, and live numbers.
 
-## ▍ 01 / about
+## Projects
 
-| key | value |
-|:--|:--|
-| `role` | security researcher · ai engineer · full-stack systems builder |
-| `founder of` | [DataBlue](https://datablue.dev) — web intelligence for LLMs |
-| `works across` | application security · LLM agents · deep research · distributed backends · developer tooling · production product engineering |
-| `status` | online, shipping |
+- [DataBlue](https://datablue.dev): Web intelligence, search infrastructure, browser orchestration and LLM-ready data APIs. I founded it.
+- [PocketDev](https://github.com/0xr3kt/PocketDev): A portable developer experience built with Dart.
+- [i3-setup](https://github.com/0xr3kt/i3-setup): A focused Linux and i3 development environment.
+- [flint-framework](https://github.com/0xr3kt/flint-framework): Agent tooling.
 
-## ▍ 02 / stack
+## Stack
 
-| layer | tools |
-|:--|:--|
-| `languages` | python · typescript · javascript · go · rust · dart · bash |
-| `web` | nodejs · react · nextjs · fastapi · tailwind · vite |
-| `ml` | pytorch · tensorflow |
-| `infra` | postgres · redis · docker · nginx · linux · git · github-actions |
-| `focus` | appsec · llm agents · deep research |
+- Languages: python, typescript, javascript, go, rust, dart, bash
+- Web: nodejs, react, nextjs, fastapi, tailwind, vite
+- ML: pytorch, tensorflow
+- Infra: postgres, redis, docker, nginx, linux, git, github-actions
+- Focus: appsec, llm agents, deep research
 
-## ▍ 03 / signal
+## Signal
+
+Live GitHub numbers, refreshed every 15 minutes by [the stats workflow](https://github.com/0xr3kt/0xr3kt/blob/main/.github/workflows/update-profile-stats.yml).
 
 <!--STATS:START-->
 | metric | value | metric | value |
@@ -48,20 +33,12 @@
 | `synced` | 2026-12-14 | `refresh` | every 15 min |
 <!--STATS:END-->
 
-## ▍ 04 / featured systems
+## Contact
 
-| project | focus |
-|:--|:--|
-| **[DataBlue](https://datablue.dev)** | web intelligence, search infrastructure, browser orchestration, LLM-ready data APIs |
-| **[PocketDev](https://github.com/0xr3kt/PocketDev)** | a portable developer experience built with Dart |
-| **[i3-setup](https://github.com/0xr3kt/i3-setup)** | a focused Linux and i3 development environment |
-| **[flint-framework](https://github.com/0xr3kt/flint-framework)** | agent tooling |
+- [GitHub](https://github.com/0xr3kt): Code, issues and pull requests.
+- [DataBlue](https://datablue.dev): The company site.
 
-## ▍ 05 / contact
+## Optional
 
-| channel | link |
-|:--|:--|
-| `github` | [github.com/0xr3kt](https://github.com/0xr3kt) |
-| `datablue` | [datablue.dev](https://datablue.dev) |
-
-<sub>`EOF` — see you in the next commit.</sub>
+- [Followers](https://github.com/0xr3kt?tab=followers): Who follows this profile.
+- [All repositories](https://github.com/0xr3kt?tab=repositories): Everything public, including experiments.
