@@ -15,7 +15,19 @@ from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
-LOGIN = "Takezo49"
+LOGIN = "0xr3kt"
+
+# Frozen totals from the previous profile (last refreshed 2026-11-01).
+# Live numbers for LOGIN are added on top of these every run.
+BASELINE = {
+    "contributions": 887,
+    "commits": 877,
+    "lines_written": 544_604,
+    "repositories": 5,
+    "pull_requests": 3,
+    "stars": 6,
+}
+BASELINE_LONGEST_STREAK = 10
 GRAPHQL_URL = "https://api.github.com/graphql"
 OUTPUT = pathlib.Path(__file__).resolve().parents[1] / "assets" / "stats.svg"
 GRAPH_OUTPUT = (
@@ -587,6 +599,9 @@ def main() -> None:
         ),
         "lines_written": lines_written,
     }
+    for key, value in BASELINE.items():
+        stats[key] += value
+    stats["longest_streak"] = max(stats["longest_streak"], BASELINE_LONGEST_STREAK)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(render_svg(stats, now), encoding="utf-8")
     GRAPH_OUTPUT.write_text(
