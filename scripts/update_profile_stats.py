@@ -603,14 +603,22 @@ def render_text_svg(text: str) -> str:
         for i, line in enumerate(lines)
     )
     mascot = ""
-    mascot_path = PROFILE_SVG.with_name("pikachu.png")
-    if mascot_path.exists():
+    margin = 24
+    # (file, display width, display height, corner)
+    for name, mw, mh, corner in (
+        ("pikachu.png", 120, 142, "top-right"),
+        ("muichiro.png", 130, 145, "bottom-right"),
+    ):
+        path = PROFILE_SVG.with_name(name)
+        if not path.exists():
+            continue
         import base64
 
-        data = base64.b64encode(mascot_path.read_bytes()).decode()
-        mw, mh = 120, 142
-        mascot = (
-            f'  <image x="{width - mw - 24}" y="24" width="{mw}" height="{mh}" '
+        data = base64.b64encode(path.read_bytes()).decode()
+        x = width - mw - margin
+        y = margin if corner == "top-right" else height - mh - margin
+        mascot += (
+            f'  <image x="{x}" y="{y}" width="{mw}" height="{mh}" '
             f'href="data:image/png;base64,{data}"/>\n'
         )
     return (
