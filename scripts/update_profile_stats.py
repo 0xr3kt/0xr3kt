@@ -564,25 +564,17 @@ def render_contribution_graph(days: dict[str, int], now: datetime) -> str:
 
 
 def render_stats_block(stats: dict, now: datetime) -> str:
-    rows = [
-        ("contributions", f"{stats['contributions']:,}"),
-        ("lines_written", f"{stats['lines_written']:,}"),
-        ("commits", f"{stats['commits']:,}"),
-        ("repositories", f"{stats['repositories']:,}"),
-        ("pull_requests", f"{stats['pull_requests']:,}"),
-        ("stars", f"{stats['stars']:,}"),
-        ("current_streak", f"{stats['current_streak']} day(s)"),
-        ("longest_streak", f"{stats['longest_streak']} day(s)"),
-    ]
-    width = max(len(key) for key, _ in rows)
     synced = now.astimezone(get_profile_timezone()).date().isoformat()
-    lines = [f"  {key}:".ljust(width + 4) + f" {value}" for key, value in rows]
-    body = "\n".join(lines)
+    n = lambda key: f"{stats[key]:,}"
+    streak = lambda key: f"{stats[key]} day" + ("" if stats[key] == 1 else "s")
     return (
-        "```yaml\n"
-        f"{body}\n\n"
-        f"  synced: {synced}   # refreshes every 15 minutes\n"
-        "```"
+        "| metric | value | metric | value |\n"
+        "|:--|--:|:--|--:|\n"
+        f"| `contributions` | **{n('contributions')}** | `lines_written` | **{n('lines_written')}** |\n"
+        f"| `commits` | **{n('commits')}** | `repositories` | **{n('repositories')}** |\n"
+        f"| `pull_requests` | **{n('pull_requests')}** | `stars` | **{n('stars')}** |\n"
+        f"| `current_streak` | **{streak('current_streak')}** | `longest_streak` | **{streak('longest_streak')}** |\n"
+        f"| `synced` | {synced} | `refresh` | every 15 min |"
     )
 
 

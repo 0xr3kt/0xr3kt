@@ -19,11 +19,12 @@
 
 ## ▍ 01 / about
 
-I work across **application security**, **LLM agents**, **deep research**, **distributed backends**, **developer tooling** and **production product engineering**.
-
-- `role` — security researcher, ai engineer, full-stack builder
-- `building` — [DataBlue](https://datablue.dev)
-- `status` — online, shipping
+| key | value |
+|:--|:--|
+| `role` | security researcher · ai engineer · full-stack systems builder |
+| `founder of` | [DataBlue](https://datablue.dev) — web intelligence for LLMs |
+| `works across` | application security · LLM agents · deep research · distributed backends · developer tooling · production product engineering |
+| `status` | online, shipping |
 
 ## ▍ 02 / stack
 
@@ -38,18 +39,9 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 ## ▍ 03 / signal
 
 <!--STATS:START-->
-```yaml
-  contributions:   1,019
-  lines_written:   819,823
-  commits:         997
-  repositories:    10
-  pull_requests:   7
-  stars:           11
-  current_streak:  1 day(s)
-  longest_streak:  10 day(s)
-
-  synced: 2026-12-14   # refreshes every 15 minutes
-```
+| metric | value |
+|:--|--:|
+| pending first sync | — |
 <!--STATS:END-->
 
 ## ▍ 04 / featured systems
@@ -63,7 +55,9 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 
 ## ▍ 05 / contact
 
-<a href="https://github.com/0xr3kt"><img src="https://img.shields.io/badge/GITHUB-0XR3KT-24ebd9?style=for-the-badge&logo=github&logoColor=071513&labelColor=081411" alt="GitHub profile" /></a>
-<a href="https://datablue.dev"><img src="https://img.shields.io/badge/EXPLORE-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="DataBlue website" /></a>
+| channel | link |
+|:--|:--|
+| `github` | [github.com/0xr3kt](https://github.com/0xr3kt) |
+| `datablue` | [datablue.dev](https://datablue.dev) |
 
 <sub>`EOF` — see you in the next commit.</sub>
