@@ -39,9 +39,13 @@
 ## ▍ 03 / signal
 
 <!--STATS:START-->
-| metric | value |
-|:--|--:|
-| pending first sync | — |
+| metric | value | metric | value |
+|:--|--:|:--|--:|
+| `contributions` | **1,022** | `lines_written` | **819,846** |
+| `commits` | **1,000** | `repositories` | **10** |
+| `pull_requests` | **7** | `stars` | **11** |
+| `current_streak` | **1 day** | `longest_streak` | **10 days** |
+| `synced` | 2026-12-14 | `refresh` | every 15 min |
 <!--STATS:END-->
 
 ## ▍ 04 / featured systems
