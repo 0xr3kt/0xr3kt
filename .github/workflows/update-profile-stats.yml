@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/update_profile_stats.py"
+      - "assets/pikachu.png"
       - ".github/workflows/update-profile-stats.yml"
 
 permissions:

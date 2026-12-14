@@ -602,12 +602,23 @@ def render_text_svg(text: str) -> str:
         f"{html.escape(line, quote=False)}</text>"
         for i, line in enumerate(lines)
     )
+    mascot = ""
+    mascot_path = PROFILE_SVG.with_name("pikachu.png")
+    if mascot_path.exists():
+        import base64
+
+        data = base64.b64encode(mascot_path.read_bytes()).decode()
+        mw, mh = 120, 142
+        mascot = (
+            f'  <image x="{width - mw - 24}" y="24" width="{mw}" height="{mh}" '
+            f'href="data:image/png;base64,{data}"/>\n'
+        )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-label="0xr3kt profile">\n'
         f'  <rect width="100%" height="100%" rx="10" fill="#000000"/>\n'
         f'  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
-        f'font-size="{size}" fill="#ffffff">\n{body}\n  </g>\n</svg>\n'
+        f'font-size="{size}" fill="#ffffff">\n{body}\n  </g>\n{mascot}</svg>\n'
     )
 
 
