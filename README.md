@@ -21,11 +21,11 @@ Security researcher, AI engineer, and full-stack systems builder. I work across 
 ## `> github signal`
 
 <p align="center">
-  <img width="99%" src="./assets/stats.svg?v=b8f32330f075" alt="Live 0xr3kt GitHub statistics" />
+  <img width="99%" src="./assets/stats.svg?v=477a5f9789bd" alt="Live 0xr3kt GitHub statistics" />
 </p>
 
 <p align="center">
-  <img width="99%" src="./assets/contribution-graph.svg?v=8ad096b505b6" alt="Live 0xr3kt contribution activity" />
+  <img width="99%" src="./assets/contribution-graph.svg?v=15462e51034c" alt="Live 0xr3kt contribution activity" />
 </p>
 
 ## `> featured systems`
