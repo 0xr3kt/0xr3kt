@@ -608,6 +608,7 @@ def render_text_svg(text: str) -> str:
     for name, mw, mh, corner in (
         ("thinker.png", 130, 136, "top-right"),
         ("happyface.png", 125, 140, "bottom-right"),
+        ("scribble.png", 150, 135, "above-bottom-right"),
     ):
         path = PROFILE_SVG.with_name(name)
         if not path.exists():
@@ -616,7 +617,12 @@ def render_text_svg(text: str) -> str:
 
         data = base64.b64encode(path.read_bytes()).decode()
         x = width - mw - margin
-        y = margin if corner == "top-right" else height - mh - margin
+        if corner == "top-right":
+            y = margin
+        elif corner == "bottom-right":
+            y = height - mh - margin
+        else:  # stacked above the bottom-right image (140 px tall) with a gap
+            y = height - 140 - margin - 12 - mh
         mascot += (
             f'  <image x="{x}" y="{y}" width="{mw}" height="{mh}" '
             f'href="data:image/png;base64,{data}"/>\n'

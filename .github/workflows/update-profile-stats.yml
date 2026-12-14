@@ -11,6 +11,7 @@ on:
       - "scripts/update_profile_stats.py"
       - "assets/thinker.png"
       - "assets/happyface.png"
+      - "assets/scribble.png"
       - ".github/workflows/update-profile-stats.yml"
 
 permissions:
