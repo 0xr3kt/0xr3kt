@@ -61,7 +61,16 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 
 <!--STATS:START-->
 ```yaml
-  pending first sync
+  contributions:   1,019
+  lines_written:   819,823
+  commits:         997
+  repositories:    10
+  pull_requests:   7
+  stars:           11
+  current_streak:  1 day(s)
+  longest_streak:  10 day(s)
+
+  synced: 2026-12-14   # refreshes every 15 minutes
 ```
 <!--STATS:END-->
 
