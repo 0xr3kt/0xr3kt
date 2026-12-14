@@ -607,7 +607,7 @@ def render_text_svg(text: str) -> str:
     # (file, display width, display height, corner)
     for name, mw, mh, corner in (
         ("thinker.png", 130, 136, "top-right"),
-        ("muichiro.png", 130, 145, "bottom-right"),
+        ("happyface.png", 125, 140, "bottom-right"),
     ):
         path = PROFILE_SVG.with_name(name)
         if not path.exists():

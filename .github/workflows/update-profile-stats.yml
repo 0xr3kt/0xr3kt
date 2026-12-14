@@ -10,7 +10,7 @@ on:
     paths:
       - "scripts/update_profile_stats.py"
       - "assets/thinker.png"
-      - "assets/muichiro.png"
+      - "assets/happyface.png"
       - ".github/workflows/update-profile-stats.yml"
 
 permissions:
