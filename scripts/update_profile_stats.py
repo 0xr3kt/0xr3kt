@@ -563,33 +563,45 @@ def render_contribution_graph(days: dict[str, int], now: datetime) -> str:
 """
 
 
+def pipe_table(rows: list[list[str]]) -> str:
+    widths = [max(len(row[i]) for row in rows) for i in range(len(rows[0]))]
+    def line(cells):
+        return "| " + " | ".join(c.ljust(w) for c, w in zip(cells, widths)) + " |"
+    sep = "| " + " | ".join("-" * w for w in widths) + " |"
+    return "\n".join([line(rows[0]), sep] + [line(r) for r in rows[1:]])
+
+
 def render_stats_block(stats: dict, now: datetime) -> str:
     synced = now.astimezone(get_profile_timezone()).date().isoformat()
     n = lambda key: f"{stats[key]:,}"
     streak = lambda key: f"{stats[key]} day" + ("" if stats[key] == 1 else "s")
-    return (
-        "| metric | value | metric | value |\n"
-        "|:--|--:|:--|--:|\n"
-        f"| `contributions` | **{n('contributions')}** | `lines_written` | **{n('lines_written')}** |\n"
-        f"| `commits` | **{n('commits')}** | `repositories` | **{n('repositories')}** |\n"
-        f"| `pull_requests` | **{n('pull_requests')}** | `stars` | **{n('stars')}** |\n"
-        f"| `current_streak` | **{streak('current_streak')}** | `longest_streak` | **{streak('longest_streak')}** |\n"
-        f"| `synced` | {synced} | `refresh` | every 15 min |"
-    )
+    rows = [
+        ["Metric", "Value"],
+        ["Contributions", n("contributions")],
+        ["Lines written", n("lines_written")],
+        ["Commits", n("commits")],
+        ["Repositories", n("repositories")],
+        ["Pull requests", n("pull_requests")],
+        ["Stars", n("stars")],
+        ["Current streak", streak("current_streak")],
+        ["Longest streak", streak("longest_streak")],
+        ["Last synced", synced],
+    ]
+    return "Live GitHub numbers, refreshed every 15 minutes.\n\n" + pipe_table(rows)
 
 
 def update_readme_stats(stats: dict, now: datetime) -> None:
     content = README.read_text(encoding="utf-8")
     block = render_stats_block(stats, now)
     updated, matches = re.subn(
-        r"(<!--STATS:START-->\n).*?(\n<!--STATS:END-->)",
+        r"(## Signal\n\n).*?(\n\n## Contact)",
         lambda m: m.group(1) + block + m.group(2),
         content,
         count=1,
         flags=re.DOTALL,
     )
     if matches != 1:
-        raise RuntimeError("Could not locate STATS markers in README.md")
+        raise RuntimeError("Could not locate Signal section in README.md")
     README.write_text(updated, encoding="utf-8")
 
 
