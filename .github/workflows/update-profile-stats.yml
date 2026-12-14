@@ -9,7 +9,7 @@ on:
       - main
     paths:
       - "scripts/update_profile_stats.py"
-      - "assets/pikachu.png"
+      - "assets/thinker.png"
       - "assets/muichiro.png"
       - ".github/workflows/update-profile-stats.yml"
 

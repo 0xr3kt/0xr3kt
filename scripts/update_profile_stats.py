@@ -606,7 +606,7 @@ def render_text_svg(text: str) -> str:
     margin = 24
     # (file, display width, display height, corner)
     for name, mw, mh, corner in (
-        ("pikachu.png", 120, 142, "top-right"),
+        ("thinker.png", 130, 136, "top-right"),
         ("muichiro.png", 130, 145, "bottom-right"),
     ):
         path = PROFILE_SVG.with_name(name)
