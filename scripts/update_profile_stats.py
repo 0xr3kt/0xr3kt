@@ -563,24 +563,42 @@ def render_contribution_graph(days: dict[str, int], now: datetime) -> str:
 """
 
 
-def update_readme_cache_keys() -> None:
+def render_stats_block(stats: dict, now: datetime) -> str:
+    rows = [
+        ("contributions", f"{stats['contributions']:,}"),
+        ("lines_written", f"{stats['lines_written']:,}"),
+        ("commits", f"{stats['commits']:,}"),
+        ("repositories", f"{stats['repositories']:,}"),
+        ("pull_requests", f"{stats['pull_requests']:,}"),
+        ("stars", f"{stats['stars']:,}"),
+        ("current_streak", f"{stats['current_streak']} day(s)"),
+        ("longest_streak", f"{stats['longest_streak']} day(s)"),
+    ]
+    width = max(len(key) for key, _ in rows)
+    synced = now.astimezone(get_profile_timezone()).date().isoformat()
+    lines = [f"  {key.ljust(width)}  :  {value}" for key, value in rows]
+    body = "\n".join(lines)
+    return (
+        "```text\n"
+        "$ ./signal --live --source github\n\n"
+        f"{body}\n\n"
+        f"  [ok] synced {synced} · refreshes every 15 min\n"
+        "```"
+    )
+
+
+def update_readme_stats(stats: dict, now: datetime) -> None:
     content = README.read_text(encoding="utf-8")
-    updated = content
-    assets = {
-        "stats.svg": hashlib.sha256(OUTPUT.read_bytes()).hexdigest()[:12],
-        "contribution-graph.svg": hashlib.sha256(
-            GRAPH_OUTPUT.read_bytes()
-        ).hexdigest()[:12],
-    }
-    for asset, cache_key in assets.items():
-        updated, matches = re.subn(
-            rf'(\./assets/{re.escape(asset)})(?:\?v=[^"\s]+)?',
-            rf"\1?v={cache_key}",
-            updated,
-            count=1,
-        )
-        if matches != 1:
-            raise RuntimeError(f"Could not locate {asset} in README.md")
+    block = render_stats_block(stats, now)
+    updated, matches = re.subn(
+        r"(<!--STATS:START-->\n).*?(\n<!--STATS:END-->)",
+        lambda m: m.group(1) + block + m.group(2),
+        content,
+        count=1,
+        flags=re.DOTALL,
+    )
+    if matches != 1:
+        raise RuntimeError("Could not locate STATS markers in README.md")
     README.write_text(updated, encoding="utf-8")
 
 
@@ -602,13 +620,7 @@ def main() -> None:
     for key, value in BASELINE.items():
         stats[key] += value
     stats["longest_streak"] = max(stats["longest_streak"], BASELINE_LONGEST_STREAK)
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(render_svg(stats, now), encoding="utf-8")
-    GRAPH_OUTPUT.write_text(
-        render_contribution_graph(stats["days"], now),
-        encoding="utf-8",
-    )
-    update_readme_cache_keys()
+    update_readme_stats(stats, now)
     print(
         json.dumps(
             {

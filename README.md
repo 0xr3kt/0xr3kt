@@ -1,43 +1,92 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Raja - Security Researcher and DataBlue Founder" />
-</p>
+<br>
+
+```text
+   ____      _         _     _
+  |  _ \    / \       | |   / \
+  | |_) |  / _ \   _  | |  / _ \
+  |  _ <  / ___ \ | |_| | / ___ \
+  |_| \_\/_/   \_\ \___/ /_/   \_\
+
+  ┌──[ 0xr3kt@github ]──[ ~ ]
+  └─▪ cat /etc/motd
+
+      security researcher  ·  ai engineer  ·  systems builder
+      founder of DataBlue  ·  web intelligence for LLMs
+```
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Takezo49&label=PROFILE%20VIEWS&color=24ebd9&labelColor=081411&style=for-the-badge&abbreviated=true" alt="Profile views" />
-  <a href="https://github.com/Takezo49?tab=followers"><img src="https://img.shields.io/github/followers/Takezo49?label=FOLLOWERS&style=for-the-badge&color=24ebd9&labelColor=081411" alt="GitHub followers" /></a>
   <a href="https://datablue.dev"><img src="https://img.shields.io/badge/BUILDING-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="Building DataBlue" /></a>
+  <a href="https://github.com/0xr3kt?tab=followers"><img src="https://img.shields.io/github/followers/0xr3kt?label=FOLLOWERS&style=for-the-badge&color=24ebd9&labelColor=081411" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=0xr3kt&label=PROFILE%20VIEWS&color=24ebd9&labelColor=081411&style=for-the-badge&abbreviated=true" alt="Profile views" />
 </p>
 
-## `> whoami`
+<br>
 
-Security researcher, AI engineer, and full-stack systems builder. I work across application security, LLM agents, deep research, distributed backends, developer tooling, and production product engineering. I am also the founder of **[DataBlue](https://datablue.dev)**.
+## `$ whoami`
 
-## `> tech stack`
+```text
+  name      raja  (0xr3kt)
+  role      security researcher / ai engineer / full-stack builder
+  focus     appsec · llm agents · deep research · distributed backends
+  shipping  developer tooling · production product engineering
+  company   DataBlue  →  https://datablue.dev
+  status    online, building
+```
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,go,rust,dart,nodejs,react,nextjs,fastapi,tailwind,vite,pytorch,tensorflow,postgres,redis,docker,nginx,linux,git,githubactions,bash&perline=11&theme=dark" alt="Takezo49 technology stack" />
+<br>
+
+## `$ ls ~/stack`
+
+```text
+  ~/stack
+  ├── languages/
+  │   ├── python        typescript     javascript
+  │   ├── go            rust           dart          bash
+  ├── web/
+  │   ├── nodejs        react          nextjs
+  │   ├── fastapi       tailwind       vite
+  ├── ml/
+  │   ├── pytorch       tensorflow
+  ├── infra/
+  │   ├── postgres      redis          docker
+  │   ├── nginx         linux          git          github-actions
+  └── focus/
+      └── appsec · llm agents · deep research
+```
+
+<br>
+
+## `$ ./github-signal --live`
+
+<!--STATS:START-->
+```text
+$ ./signal --live --source github
+
+  pending first sync...
+```
+<!--STATS:END-->
+
+<br>
+
+## `$ cat ~/featured-systems.md`
+
+- ▪ **[DataBlue](https://datablue.dev)** — web intelligence, search infrastructure, browser orchestration, LLM-ready data APIs
+- ▪ **[PocketDev](https://github.com/0xr3kt/PocketDev)** — a portable developer experience built with Dart
+- ▪ **[i3-setup](https://github.com/0xr3kt/i3-setup)** — a focused Linux and i3 development environment
+- ▪ **[flint-framework](https://github.com/0xr3kt/flint-framework)** — agent tooling
+
+<br>
+
+## `$ ./contact --open`
+
+<p>
+  <a href="https://github.com/0xr3kt"><img src="https://img.shields.io/badge/GITHUB-0XR3KT-24ebd9?style=for-the-badge&logo=github&logoColor=071513&labelColor=081411" alt="GitHub profile" /></a>
+  <a href="https://datablue.dev"><img src="https://img.shields.io/badge/EXPLORE-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="DataBlue website" /></a>
 </p>
 
-## `> github signal`
+```text
+  $ exit
+  logout · connection to 0xr3kt closed. see you in the next commit.
+```
 
-<p align="center">
-  <img width="99%" src="./assets/stats.svg?v=24e075b54d88" alt="Live Takezo49 GitHub statistics" />
-</p>
-
-<p align="center">
-  <img width="99%" src="./assets/contribution-graph.svg?v=3beeb32e5cd5" alt="Live Takezo49 contribution activity" />
-</p>
-
-## `> featured systems`
-
-| Project | Focus |
-|:--|:--|
-| **[DataBlue](https://datablue.dev)** | Web intelligence, search infrastructure, browser orchestration, and LLM-ready data APIs. |
-| **[dev-sync](https://github.com/Takezo49/dev-sync)** | TypeScript tooling for a cleaner development workflow. |
-| **[PocketDev](https://github.com/Takezo49/PocketDev)** | A portable developer experience built with Dart. |
-| **[i3-setup](https://github.com/Takezo49/i3-setup)** | A focused Linux and i3 development environment. |
-
-<p align="center">
-  <a href="https://github.com/Takezo49"><img src="https://img.shields.io/badge/GITHUB-TAKEZO49-24ebd9?style=for-the-badge&logo=github&logoColor=071513&labelColor=081411" alt="GitHub profile" /></a>
-  <a href="https://datablue.dev"><img src="https://img.shields.io/badge/EXPLORE-DATABLUE-24ebd9?style=for-the-badge&logoColor=071513&labelColor=081411" alt="DataBlue website" /></a>
-</p>
+<br>
