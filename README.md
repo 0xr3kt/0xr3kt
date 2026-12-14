@@ -1,5 +1,3 @@
-<br>
-
 ```text
    ____      _         _     _
   |  _ \    / \       | |   / \
@@ -19,27 +17,13 @@
   <img src="https://komarev.com/ghpvc/?username=0xr3kt&label=PROFILE%20VIEWS&color=24ebd9&labelColor=081411&style=for-the-badge&abbreviated=true" alt="Profile views" />
 </p>
 
-<br>
-
----
-
-<br>
-
 ## ▍ 01 / about
 
 I work across **application security**, **LLM agents**, **deep research**, **distributed backends**, **developer tooling** and **production product engineering**.
 
-&nbsp;
-
 - `role` — security researcher, ai engineer, full-stack builder
 - `building` — [DataBlue](https://datablue.dev)
 - `status` — online, shipping
-
-<br>
-
----
-
-<br>
 
 ## ▍ 02 / stack
 
@@ -50,12 +34,6 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 | `ml` | pytorch · tensorflow |
 | `infra` | postgres · redis · docker · nginx · linux · git · github-actions |
 | `focus` | appsec · llm agents · deep research |
-
-<br>
-
----
-
-<br>
 
 ## ▍ 03 / signal
 
@@ -74,12 +52,6 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 ```
 <!--STATS:END-->
 
-<br>
-
----
-
-<br>
-
 ## ▍ 04 / featured systems
 
 | project | focus |
@@ -89,19 +61,9 @@ I work across **application security**, **LLM agents**, **deep research**, **dis
 | **[i3-setup](https://github.com/0xr3kt/i3-setup)** | a focused Linux and i3 development environment |
 | **[flint-framework](https://github.com/0xr3kt/flint-framework)** | agent tooling |
 
-<br>
-
----
-
-<br>
-
 ## ▍ 05 / contact
 
 <a href="https://github.com/0xr3kt"><img src="https://img.shields.io/badge/GITHUB-0XR3KT-24ebd9?style=for-the-badge&logo=github&logoColor=071513&labelColor=081411" alt="GitHub profile" /></a>
 <a href="https://datablue.dev"><img src="https://img.shields.io/badge/EXPLORE-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="DataBlue website" /></a>
 
-<br>
-
 <sub>`EOF` — see you in the next commit.</sub>
-
-<br>
