@@ -576,13 +576,12 @@ def render_stats_block(stats: dict, now: datetime) -> str:
     ]
     width = max(len(key) for key, _ in rows)
     synced = now.astimezone(get_profile_timezone()).date().isoformat()
-    lines = [f"  {key.ljust(width)}  :  {value}" for key, value in rows]
+    lines = [f"  {key}:".ljust(width + 4) + f" {value}" for key, value in rows]
     body = "\n".join(lines)
     return (
-        "```text\n"
-        "$ ./signal --live --source github\n\n"
+        "```yaml\n"
         f"{body}\n\n"
-        f"  [ok] synced {synced} · refreshes every 15 min\n"
+        f"  synced: {synced}   # refreshes every 15 minutes\n"
         "```"
     )
 
