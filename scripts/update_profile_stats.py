@@ -15,7 +15,7 @@ from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
-LOGIN = "0xr3kt"
+LOGIN = "Takezo49"
 GRAPHQL_URL = "https://api.github.com/graphql"
 OUTPUT = pathlib.Path(__file__).resolve().parents[1] / "assets" / "stats.svg"
 GRAPH_OUTPUT = (
