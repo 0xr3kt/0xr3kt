@@ -33,7 +33,19 @@ What I build it with.
 
 ## Signal
 
-pending first sync
+Live GitHub numbers, refreshed every 15 minutes.
+
+| Metric         | Value      |
+| -------------- | ---------- |
+| Contributions  | 1,024      |
+| Lines written  | 819,921    |
+| Commits        | 1,002      |
+| Repositories   | 10         |
+| Pull requests  | 7          |
+| Stars          | 11         |
+| Current streak | 1 day      |
+| Longest streak | 10 days    |
+| Last synced    | 2026-12-14 |
 
 ## Contact
 
