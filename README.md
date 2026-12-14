@@ -14,7 +14,7 @@
 > founder of [DataBlue](https://datablue.dev) — web intelligence for LLMs
 
 <p align="left">
-  <a href="https://datablue.dev"><img src="https://img.shields.io/badge/BUILDING-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="Building DataBlue" /></a>
+  <a href="https://datablue.dev"><img src="https://img.shields.io/badge/FOUNDER-DATABLUE-24ebd9?style=for-the-badge&labelColor=081411" alt="Founder of DataBlue" /></a>
   <a href="https://github.com/0xr3kt?tab=followers"><img src="https://img.shields.io/github/followers/0xr3kt?label=FOLLOWERS&style=for-the-badge&color=24ebd9&labelColor=081411" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=0xr3kt&label=PROFILE%20VIEWS&color=24ebd9&labelColor=081411&style=for-the-badge&abbreviated=true" alt="Profile views" />
 </p>
