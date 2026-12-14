@@ -36,6 +36,8 @@ GRAPH_OUTPUT = (
     / "contribution-graph.svg"
 )
 README = pathlib.Path(__file__).resolve().parents[1] / "README.md"
+LLMS = pathlib.Path(__file__).resolve().parents[1] / "llms.txt"
+PROFILE_SVG = pathlib.Path(__file__).resolve().parents[1] / "assets" / "profile.svg"
 
 
 def graphql(query: str, variables: dict | None = None) -> dict:
@@ -590,8 +592,27 @@ def render_stats_block(stats: dict, now: datetime) -> str:
     return "Live GitHub numbers, refreshed every 15 minutes.\n\n" + pipe_table(rows)
 
 
+def render_text_svg(text: str) -> str:
+    lines = text.rstrip("\n").split("\n")
+    pad, line_h, char_w, size = 28, 22, 8.43, 14
+    width = int(max(len(line) for line in lines) * char_w + pad * 2)
+    height = len(lines) * line_h + pad * 2
+    body = "\n".join(
+        f'  <text x="{pad}" y="{pad + (i + 1) * line_h - 6}" xml:space="preserve">'
+        f"{html.escape(line, quote=False)}</text>"
+        for i, line in enumerate(lines)
+    )
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-label="0xr3kt profile">\n'
+        f'  <rect width="100%" height="100%" rx="10" fill="#000000"/>\n'
+        f'  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
+        f'font-size="{size}" fill="#ffffff">\n{body}\n  </g>\n</svg>\n'
+    )
+
+
 def update_readme_stats(stats: dict, now: datetime) -> None:
-    content = README.read_text(encoding="utf-8")
+    content = LLMS.read_text(encoding="utf-8")
     block = render_stats_block(stats, now)
     updated, matches = re.subn(
         r"(## Signal\n\n).*?(\n\n## Contact)",
@@ -601,8 +622,18 @@ def update_readme_stats(stats: dict, now: datetime) -> None:
         flags=re.DOTALL,
     )
     if matches != 1:
-        raise RuntimeError("Could not locate Signal section in README.md")
-    README.write_text(updated, encoding="utf-8")
+        raise RuntimeError("Could not locate Signal section in llms.txt")
+    LLMS.write_text(updated, encoding="utf-8")
+    PROFILE_SVG.parent.mkdir(parents=True, exist_ok=True)
+    PROFILE_SVG.write_text(render_text_svg(updated), encoding="utf-8")
+    key = hashlib.sha256(PROFILE_SVG.read_bytes()).hexdigest()[:12]
+    readme = README.read_text(encoding="utf-8")
+    readme, n = re.subn(
+        r"(\./assets/profile\.svg)(?:\?v=[^\"\s]+)?", rf"\1?v={key}", readme, count=1
+    )
+    if n != 1:
+        raise RuntimeError("Could not locate profile.svg in README.md")
+    README.write_text(readme, encoding="utf-8")
 
 
 def main() -> None:
