@@ -62,7 +62,16 @@
 ```text
 $ ./signal --live --source github
 
-  pending first sync...
+  contributions   :  1,018
+  lines_written   :  819,763
+  commits         :  996
+  repositories    :  10
+  pull_requests   :  7
+  stars           :  11
+  current_streak  :  1 day(s)
+  longest_streak  :  10 day(s)
+
+  [ok] synced 2026-12-14 · refreshes every 15 min
 ```
 <!--STATS:END-->
 
