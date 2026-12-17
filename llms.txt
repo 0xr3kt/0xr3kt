@@ -39,7 +39,7 @@ Live GitHub numbers, refreshed every 15 minutes.
 | Contributions  | 1,031      |
 | Lines written  | 820,065    |
 | Commits        | 1,009      |
-| Repositories   | 10         |
+| Repositories   | 11         |
 | Pull requests  | 7          |
 | Stars          | 11         |
 | Current streak | 0 days     |
