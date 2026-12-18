@@ -37,12 +37,12 @@ Live GitHub numbers, refreshed every 15 minutes.
 | Metric         | Value      |
 | -------------- | ---------- |
 | Contributions  | 1,049      |
-| Lines written  | 823,215    |
+| Lines written  | 1,097,087  |
 | Commits        | 1,026      |
 | Repositories   | 11         |
 | Pull requests  | 7          |
 | Stars          | 11         |
-| Current streak | 1 day      |
+| Current streak | 2 days     |
 | Longest streak | 10 days    |
 | Last synced    | 2026-12-19 |
 
