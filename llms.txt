@@ -1,11 +1,7 @@
 # 0xr3kt
 
-> Security researcher, AI engineer and full-stack systems builder.
+> Systems programmer. C, Rust and assembly first, everything else on top.
 > Founder of DataBlue, web intelligence for LLMs.
-
-Status: online, shipping. Works across application security, LLM agents,
-deep research, distributed backends, developer tooling and production
-product engineering.
 
 ## Projects
 
@@ -22,13 +18,13 @@ What I build, and where to find it.
 
 What I build it with.
 
-| Layer     | Tools                                                      |
-| --------- | ---------------------------------------------------------- |
-| Languages | python, typescript, javascript, go, rust, dart, bash       |
-| Web       | nodejs, react, nextjs, fastapi, tailwind, vite             |
-| ML        | pytorch, tensorflow                                        |
-| Infra     | postgres, redis, docker, nginx, linux, git, github-actions |
-| Focus     | appsec, llm agents, deep research                          |
+| Layer     | Tools                                                   |
+| --------- | ------------------------------------------------------- |
+| Languages | c, c++, rust, zig, x86-64 asm, go, python, bash         |
+| Systems   | linux internals, memory, concurrency, networking        |
+| Infra     | postgres, redis, docker, nginx, git, github-actions     |
+| Product   | typescript, react, nextjs, fastapi, pytorch             |
+| Focus     | low-level systems, performance, dev tooling, llm agents |
 
 ## Signal
 
