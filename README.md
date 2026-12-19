@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg?v=54dfc2f198ac" width="100%" alt="0xr3kt: systems programmer. C, Rust and assembly first. Founder of DataBlue. Full text in llms.txt." />
+  <img src="./assets/profile.svg?v=c419b1a8159d" width="100%" alt="0xr3kt: systems programmer. C, Rust and assembly first. Founder of DataBlue. Full text in llms.txt." />
 </p>
 
 <p align="center">
