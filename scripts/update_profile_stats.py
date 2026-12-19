@@ -589,7 +589,7 @@ def render_stats_block(stats: dict, now: datetime) -> str:
         ["Longest streak", streak("longest_streak")],
         ["Last synced", synced],
     ]
-    return "Live GitHub numbers, refreshed every 15 minutes.\n\n" + pipe_table(rows)
+    return pipe_table(rows)
 
 
 def render_text_svg(text: str) -> str:

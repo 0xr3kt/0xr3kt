@@ -2,6 +2,7 @@
 
 > Systems programmer. C, Rust and assembly first, everything else on top.
 > Founder of DataBlue, web intelligence for LLMs.
+> Open source contribution addict.
 
 ## Projects
 
@@ -27,8 +28,6 @@ What I build it with.
 | Focus     | low-level systems, performance, dev tooling, llm agents |
 
 ## Signal
-
-Live GitHub numbers, refreshed every 15 minutes.
 
 | Metric         | Value      |
 | -------------- | ---------- |
