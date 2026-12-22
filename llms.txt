@@ -31,11 +31,11 @@ What I build it with.
 
 | Metric         | Value      |
 | -------------- | ---------- |
-| Contributions  | 1,069      |
+| Contributions  | 1,072      |
 | Lines written  | 1,097,330  |
 | Commits        | 1,033      |
 | Repositories   | 15         |
-| Pull requests  | 14         |
+| Pull requests  | 17         |
 | Stars          | 10         |
 | Current streak | 5 days     |
 | Longest streak | 10 days    |
